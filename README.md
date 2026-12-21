@@ -1,49 +1,47 @@
-<img src="gambar/wabb.png" width="72" alt="Logo WABB">
+<img src="gambar/wabb.png" width="72" alt="WABB logo">
 
-# WABB untuk HP lama
+# WABB for older phones
 
-Klien WhatsApp tidak resmi untuk BlackBerry 10 dan Android jadul.
+An unofficial WhatsApp client for BlackBerry 10 and older Android phones.
 
-**[Buka halaman unduhan](https://addrm.github.io/wabb/)** | [English page](https://addrm.github.io/wabb/en.html)
+**[Open the download page](https://addrm.github.io/wabb/en.html)**
 
-> **Baca dulu:** WABB bukan aplikasi resmi dan tidak terhubung dengan WhatsApp atau Meta. WhatsApp dapat membatasi atau memblokir akun yang memakainya. Gunakan dengan risiko sendiri.
+> **Read this first:** WABB is not an official app and is not affiliated with WhatsApp or Meta. WhatsApp may restrict or ban accounts that use it. Use it at your own risk.
 
-## Untuk HP apa
+## Supported phones
 
-| HP | Berkas | Syarat |
+| Phone | File | Requirements |
 |---|---|---|
-| BlackBerry 10 | `.bar` | OS 10.3.1 ke atas, sudah di-root |
-| Android | `.apk` | Android 2.3 ke atas |
-| Symbian Anna dan Belle | Belum tersedia | Masih tahap awal pengembangan |
+| BlackBerry 10 | `.bar` | OS 10.3.1 or later, rooted |
+| Android | `.apk` | Android 2.3 or later |
+| Symbian Anna and Belle | Not available yet | Early development |
 
-BlackBerry 10 yang belum di-root bisa memakai versi Android (`.apk`).
+If your BlackBerry 10 phone is not rooted, use the Android version (`.apk`) instead.
 
-WABB masuk sebagai perangkat tertaut, jadi HP utama dengan WhatsApp tetap diperlukan.
+WABB signs in as a linked device, so you still need your main phone with WhatsApp.
 
-## Memasang di Android
+The Android app is currently available in Indonesian only.
 
-1. Buka Setelan, lalu Keamanan. Di Android 2.3: Setelan, lalu Aplikasi.
-2. Nyalakan "Sumber tidak dikenal".
-3. Buka berkas `.apk` yang diunduh, lalu pilih Pasang.
+## Installing on Android
 
-Browser HP lama sering gagal membuka situs aman. Bila unduhan gagal, unduh di komputer, lalu salin ke HP lewat kabel USB atau kartu memori.
+1. Open Settings, then Security. On Android 2.3: Settings, then Applications.
+2. Turn on "Unknown sources".
+3. Open the downloaded `.apk` file, then choose Install.
 
-## Memastikan berkasnya asli
+Browsers on older phones often cannot open secure sites. If the download fails, download the file on a computer, then copy it to the phone with a USB cable or memory card.
 
-Cocokkan kode SHA-256 berkas Anda dengan kode di halaman unduhan. Di Windows, buka Command Prompt di folder unduhan, lalu ketik:
+## Checking that your file is genuine
+
+Compare the SHA-256 code of your file with the code on the download page. On Windows, open Command Prompt in the download folder and type:
 
 ```
-certutil -hashfile nama-berkas SHA256
+certutil -hashfile file-name SHA256
 ```
 
-## Isi repositori ini
+## What is in this repository
 
-Halaman unduhan dan berkas aplikasi siap pasang. Kode sumber aplikasi tidak ada di sini.
-
-## In English
-
-WABB is an unofficial WhatsApp client for rooted BlackBerry 10 phones (OS 10.3.1 and later) and older Android phones (2.3 and later). It is not affiliated with WhatsApp or Meta, and WhatsApp may restrict or ban accounts that use it. Use it at your own risk. Downloads and instructions are on the [English page](https://addrm.github.io/wabb/en.html).
+The download page and the ready-to-install app files. The app source code is not included.
 
 ---
 
-WhatsApp, BlackBerry, Android, dan Symbian adalah merek milik pemiliknya masing-masing.
+WhatsApp, BlackBerry, Android and Symbian are trademarks of their respective owners.
