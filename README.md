@@ -20,7 +20,7 @@ If your BlackBerry 10 phone is not rooted, use the Android version (`.apk`) inst
 
 WABB signs in as a linked device, so you still need your main phone with WhatsApp.
 
-The Android app is currently available in Indonesian only.
+The Android app is available in Indonesian and English. It starts in Indonesian: tap "English" on the welcome page, or change it in Settings.
 
 ## Installing on Android
 
