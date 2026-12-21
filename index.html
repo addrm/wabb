@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="alternate" hreflang="en" href="en.html">
+<meta property="og:image" content="https://addrm.github.io/wabb/gambar/pratinjau.png">
+<link rel="icon" type="image/png" href="gambar/favicon.png">
+<title>WABB untuk HP lama</title>
+<meta name="description" content="Unduh WABB, klien WhatsApp tidak resmi untuk BlackBerry 10, Android lama, dan Symbian.">
+<!-- Sengaja tanpa flexbox, grid, SVG, font web, dan JS baru: harus terbuka di browser Android 2.3, Symbian, dan BB10. -->
+<style>
+*{-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:#14233b;font:16px/1.55 "Slate Pro","Nokia Sans",Roboto,"Droid Sans","Segoe UI",Arial,sans-serif}
+h1,h2,h3,p,ol,ul{margin:0}
+a{color:#0a5394}
+a:focus{outline:3px solid #14233b;outline-offset:2px}
+.isi{max-width:1000px;margin:0 auto;padding:0 20px}
+.draf{background:#14233b;color:#fff;font-size:14px;padding:9px 0}
+.bahasa{float:right;color:#fff;font-weight:bold;padding:9px 0 9px 20px;margin:-9px 0}
+.atas{background:#9ad24c url(gambar/pola.png);text-align:center;padding:34px 0 0}
+.logo{display:block;margin:0 auto 12px;width:72px;height:72px}
+.atas h1{font-size:50px;line-height:1.05;font-weight:bold}
+.atas p{font-size:18px;max-width:560px;margin:12px auto 0}
+.hp{width:100%;max-width:800px;margin:30px auto 0;border-collapse:collapse;table-layout:fixed}
+.hp td{padding:0 6px;vertical-align:bottom;text-align:center}
+.hp a{display:block;color:#14233b;text-decoration:none;font-weight:bold;font-size:18px;line-height:1.25}
+.hp img{display:block;margin:0 auto;width:72%;max-width:176px;border:0}
+.nama td{background:#14233b;padding:0;vertical-align:top}
+.nama a{color:#fff;padding:14px 6px 18px}
+.nama span{display:block;font-weight:normal;font-size:14px;color:#cdd8e6}
+.nama .cocok{background:#0a5fa8}
+.nama .cocok span{color:#fff}
+.meja{background:#14233b}
+.plat{padding:40px 0;border-bottom:2px solid #14233b}
+.kiri{float:left;width:48%;padding-right:20px}
+.kanan{float:left;width:52%}
+.lurus:after{content:"";display:block;clear:both}
+h2{font-size:30px;line-height:1.15}
+h3{font-size:18px;margin-bottom:8px}
+.ket{margin-top:3px}
+.os img{float:left}
+.os div{margin-left:90px}
+.os h2{font-size:26px}
+.untuk{display:none;background:#9ad24c;font-weight:bold;font-size:14px;padding:4px 10px;margin-bottom:10px}
+.ada .untuk{display:inline-block}
+.tombol{display:inline-block;background:#0a5fa8;color:#fff;font-weight:bold;font-size:18px;text-decoration:none;padding:13px 22px;margin-top:18px;min-height:48px}
+.tombol:hover{background:#084b86}
+.tunggu,.tunggu:hover{background:#e3e8ee;color:#3f4e62}
+.kecil{font-size:14px;color:#3f4e62;margin-top:8px}
+.awas{background:#fff3cf;padding:16px 0}
+.baru{font-size:16px;margin:22px 0 0}
+.sidik span{font:12px/1.4 "Courier New",monospace;word-wrap:break-word}
+.syarat{font-weight:bold;margin-top:12px}
+ul,ol{padding-left:22px}
+li{margin-bottom:5px}
+.kanan h3+ul{margin-bottom:22px}
+.kopi{background:#0a5fa8;color:#fff;padding:44px 0}
+.kopi img{float:right;width:190px;margin-left:30px}
+.kopi p{max-width:560px;margin-top:10px}
+.kopi .tombol{background:#9ad24c;color:#14233b}
+.kopi .tombol:hover{background:#aee06a}
+.cerita{padding:40px 0}
+.cerita p{max-width:680px;margin-top:12px;font-size:18px}
+.tanya{padding:40px 0 20px}
+.tanya h3{margin:22px 0 4px}
+.tanya p{max-width:680px}
+.kaki{background:#14233b;color:#cdd8e6;font-size:14px;padding:24px 0}
+@media (max-width:640px){
+.atas{padding-top:24px}
+.atas h1{font-size:38px}
+.atas p{font-size:16px}
+.isi{padding:0 16px}
+.hp{margin-top:22px}
+.hp td{padding:0 2px}
+.hp img{width:86%}
+.nama td{padding:0}
+.nama a{font-size:15px;padding:12px 3px 14px}
+.nama span{font-size:13px}
+.kiri,.kanan{float:none;width:auto;padding:0}
+.kanan{margin-top:26px}
+.plat{padding:28px 0}
+h2{font-size:26px}
+.os h2{font-size:24px}
+.tombol{display:block;text-align:center}
+.kopi,.cerita{padding:30px 0}
+.cerita p{font-size:16px}
+.kopi img{width:104px;margin-left:14px}
+}
+</style>
+</head>
+<body>
+<div class="draf"><div class="isi lurus"><a class="bahasa" href="en.html">English</a></div></div>
+
+<div class="atas">
+<div class="isi">
+<img class="logo" src="gambar/wabb.png" width="72" height="72" alt="">
+<h1>WABB untuk HP lama</h1>
+<p>Klien WhatsApp tidak resmi untuk BlackBerry 10, Android jadul, dan Symbian. Pilih HP Anda.</p>
+</div>
+<table class="hp" role="presentation"><tr>
+<td><a href="#bb10"><img src="gambar/bb10.png" width="176" alt="HP BlackBerry 10 dengan keyboard"></a></td>
+<td><a href="#android"><img src="gambar/android.png" width="176" alt="HP Android lama"></a></td>
+<td><a href="#symbian"><img src="gambar/symbian.png" width="176" alt="HP Symbian dengan keyboard"></a></td>
+</tr></table>
+<div class="meja"><table class="hp nama" role="presentation" style="margin-top:0"><tr>
+<td id="n-bb10"><a href="#bb10">BB OS 10<span>10.3.1 ke atas</span></a></td>
+<td id="n-android"><a href="#android">Android<span>jadul, 2.3 ke atas</span></a></td>
+<td id="n-symbian"><a href="#symbian">Symbian<span>Anna &ndash; Belle</span></a></td>
+</tr></table></div>
+</div>
+
+<div class="awas"><div class="isi"><b>Baca dulu:</b> WABB bukan aplikasi resmi. WhatsApp dapat membatasi atau memblokir akun yang memakainya. Gunakan dengan risiko sendiri.</div></div>
+
+<div id="daftar">
+<div class="plat" id="bb10"><div class="isi lurus">
+<div class="kiri">
+<b class="untuk">Cocok untuk HP ini</b>
+<div class="os lurus"><img src="gambar/os_bb10.png" width="76" height="56" alt=""><div><h2>BlackBerry OS 10</h2>
+<p class="ket">Untuk OS 10.3.1 ke atas.</p></div></div>
+<a class="tombol" href="unduh/WABB_0.69.12.bar">Unduh untuk BB10</a>
+<p class="syarat">Khusus HP BB10 yang sudah di-root.</p>
+<p class="kecil">Versi 0.69.12, berkas .bar, 12,6 MB<br>21 Desember 2026</p>
+<h3 class="baru">Yang baru</h3>
+<ul class="kecil">
+<li>Ikon WABB baru, juga di Hub dan layar kunci</li>
+<li>Centang dan urutan daftar chat langsung berubah</li>
+<li>Pesan dari BlackBerry Hub lebih cepat terkirim</li>
+</ul>
+<p class="kecil sidik"><b>SHA-256</b><br><span id="sha-bb10">a7cd91928012f79077216a3273dd3f4c22cbb6afb9d16fbdcc03a46bfe765814</span></p>
+</div>
+<div class="kanan">
+<h3>Yang bisa dipakai</h3>
+<ul>
+<li>Chat pribadi dan grup</li>
+<li>Foto, video, stiker, dan pesan suara</li>
+<li>Status</li>
+<li>Pesan masuk ke BlackBerry Hub</li>
+</ul>
+<h3>Belum bisa</h3>
+<ul>
+<li>Menjawab panggilan grup. WABB hanya memberi tahu, jawab di HP utama</li>
+<li>Mengirim pesan atau reaksi ke channel</li>
+</ul>
+<h3>HP belum di-root?</h3>
+<p>Berkas .bar ini tidak bisa dipasang tanpa root. Pakai <a href="#android">versi Android (.apk)</a>.</p>
+</div>
+</div></div>
+
+<div class="plat" id="android"><div class="isi lurus">
+<div class="kiri">
+<b class="untuk">Cocok untuk HP ini</b>
+<div class="os lurus"><img src="gambar/os_android.png" width="76" height="56" alt=""><div><h2>Android jadul</h2>
+<p class="ket">Untuk Android 2.3 ke atas.</p></div></div>
+<a class="tombol" href="unduh/WABB_0.77.0.apk">Unduh untuk Android</a>
+<p class="kecil">Versi 0.77.0, berkas .apk, 7,8 MB<br>20 Desember 2026</p>
+<h3 class="baru">Yang baru</h3>
+<ul class="kecil">
+<li>Kirim dokumen dan video sampai 64 MB</li>
+<li>Teruskan media lebih cepat</li>
+<li>Tekan lama untuk memilih beberapa pesan</li>
+<li>Pintasan di layar utama dengan gambar pilihan sendiri</li>
+</ul>
+<p class="kecil sidik"><b>SHA-256</b><br><span id="sha-android">c3030685252c69884a1b170676b5651f9ec1527160eb776dcb852bf19e9991d2</span></p>
+</div>
+<div class="kanan">
+<h3>Yang bisa dipakai</h3>
+<ul>
+<li>Chat pribadi dan grup, dengan reaksi emoji</li>
+<li>Foto, video, dokumen, stiker, dan pesan suara</li>
+<li>Status</li>
+<li>Teruskan media, dan menu Bagikan dari aplikasi lain</li>
+</ul>
+<h3>Belum bisa</h3>
+<ul>
+<li>Membuat status. Baru bisa melihat</li>
+<li>Menjawab panggilan grup</li>
+<li>Stiker bergerak. Tampil sebagai gambar diam</li>
+<li>Bahasa lain. Aplikasinya baru berbahasa Indonesia</li>
+</ul>
+<h3>Cara memasang</h3>
+<ol>
+<li>Buka Setelan, lalu Keamanan. Di Android 2.3: Setelan, lalu Aplikasi.</li>
+<li>Nyalakan &ldquo;Sumber tidak dikenal&rdquo;.</li>
+<li>Buka berkas .apk yang diunduh, lalu pilih Pasang.</li>
+</ol>
+</div>
+</div></div>
+
+<div class="plat" id="symbian"><div class="isi lurus">
+<div class="kiri">
+<b class="untuk">Cocok untuk HP ini</b>
+<div class="os lurus"><img src="gambar/os_symbian.png" width="76" height="56" alt=""><div><h2>Symbian</h2>
+<p class="ket">Untuk Symbian Anna dan Belle.</p></div></div>
+<span class="tombol tunggu">Belum tersedia</span>
+<p class="kecil">Masih tahap awal pengembangan</p>
+</div>
+<div class="kanan">
+<h3>Rencananya</h3>
+<ul>
+<li>Satu berkas .sis untuk Anna dan Belle</li>
+<li>Tampilan mengikuti gaya asli Symbian</li>
+<li>Dirancang lebih dulu untuk Nokia E6</li>
+</ul>
+</div>
+</div></div>
+</div>
+
+<div class="cerita"><div class="isi">
+<h2>Berawal dari hobi baru</h2>
+<p>Saya menemukan hobi baru: membuat aplikasi untuk HP lawas, ditemani Claude Code. Sistemnya memang sudah lama ditinggalkan, tapi HP-nya masih menyala dan tombolnya masih enak ditekan. Sayang kalau cuma disimpan di laci.</p>
+<p>Saya bukan pengembang aplikasi dan tidak punya latar belakang coding. Seluruh kode WABB ditulis dengan bantuan AI: hampir semuanya Claude Code, sedikit Codex. Bagian saya mencari ide, mencobanya di HP, lalu cerewet kalau ada yang tidak beres.</p>
+<p>Dari situlah WABB lahir. Ini proyek hobi, bukan buatan perusahaan, jadi masih ada yang belum rapi. Saya benahi pelan-pelan.</p>
+</div></div>
+
+<div class="tanya"><div class="isi">
+<h2>Sebelum memasang</h2>
+<h3>Apakah ini aplikasi resmi WhatsApp?</h3>
+<p>Bukan. WABB dibuat sendiri dan tidak terhubung dengan WhatsApp atau Meta. WhatsApp dapat membatasi atau memblokir akun yang memakai aplikasi tidak resmi. Gunakan dengan risiko sendiri.</p>
+<h3>Apakah HP utama masih diperlukan?</h3>
+<p>Ya. WABB masuk sebagai perangkat tertaut. Di HP utama, buka WhatsApp, pilih Perangkat tertaut, lalu ikuti petunjuk di WABB.</p>
+<h3>Apakah pesan saya lewat server WABB?</h3>
+<p>Tidak. WABB tersambung langsung ke WhatsApp, dan pesan disimpan di HP Anda.</p>
+<h3>Unduhan gagal di HP lama?</h3>
+<p>Browser lama sering gagal membuka situs aman. Unduh berkasnya di komputer, lalu salin ke HP lewat kabel USB atau kartu memori.</p>
+<h3>Bagaimana memastikan berkasnya asli?</h3>
+<p>Cocokkan kode SHA-256 berkas Anda dengan kode di halaman ini. Di Windows, buka Command Prompt di folder unduhan, lalu ketik: certutil -hashfile nama-berkas SHA256</p>
+</div></div>
+
+<div class="kaki"><div class="isi">WABB oleh addrm_wawan. WhatsApp, BlackBerry, Android, dan Symbian adalah merek milik pemiliknya masing-masing. Robot Android dibuat dan dibagikan oleh Google, dipakai sesuai lisensi Creative Commons 3.0 Attribution.</div></div>
+
+<script>
+(function () {
+  var u = navigator.userAgent, p = '';
+  if (/BB10/.test(u)) p = 'bb10';
+  else if (/Symbian|Series60|SymbOS/i.test(u)) p = 'symbian';
+  else if (/Android/.test(u)) p = 'android';
+  if (!p) return;
+  var k = document.getElementById(p), d = document.getElementById('daftar');
+  k.className += ' ada';
+  document.getElementById('n-' + p).className = 'cocok';
+  d.insertBefore(k, d.firstChild);
+})();
+</script>
+</body>
+</html>
