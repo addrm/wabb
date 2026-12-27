@@ -2,7 +2,7 @@
 
 # WABB for older phones
 
-An unofficial WhatsApp client for BlackBerry 10 and older Android phones.
+An unofficial WhatsApp client for BlackBerry 10, older Android phones and Symbian.
 
 **[Open the download page](https://addrm.github.io/wabb/en.html)**
 
@@ -14,7 +14,7 @@ An unofficial WhatsApp client for BlackBerry 10 and older Android phones.
 |---|---|---|
 | BlackBerry 10 | `.bar` | OS 10.3.1 or later, rooted |
 | Android | `.apk` | Android 2.3 or later |
-| Symbian Anna and Belle | Not available yet | Early development |
+| Symbian Anna and Belle | `.sis` | Hacked phone. Trial version, so far only tried on a Nokia E6 with Anna |
 
 If your BlackBerry 10 phone is not rooted, use the Android version (`.apk`) instead.
 
@@ -30,6 +30,13 @@ The Android app is available in Indonesian and English. It starts in Indonesian:
 
 Browsers on older phones often cannot open secure sites. If the download fails, download the file on a computer, then copy it to the phone with a USB cable or memory card.
 
+## Installing on Symbian
+
+1. Make sure the phone is hacked. Without it the `.sis` file cannot be installed.
+2. The Symbian browser cannot open this site yet. Download on a computer or another phone, then send the `.sis` file to the Symbian phone over USB cable or Bluetooth.
+3. On the phone open Application manager, then Installation settings. Set "Software installation" to "All".
+4. Open the `.sis` file, then choose Install.
+
 ## Checking that your file is genuine
 
 Compare the SHA-256 code of your file with the code on the download page. On Windows, open Command Prompt in the download folder and type:
@@ -41,6 +48,8 @@ certutil -hashfile file-name SHA256
 ## What is in this repository
 
 The download page and the ready-to-install app files. The app source code is not included.
+
+The WABB engine, the part that connects to WhatsApp, is open source under GPL-3.0: [github.com/addrm/wabb-engine](https://github.com/addrm/wabb-engine)
 
 ---
 
