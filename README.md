@@ -22,6 +22,19 @@ WABB signs in as a linked device, so you still need your main phone with WhatsAp
 
 The Android app is available in Indonesian and English. It starts in Indonesian: tap "English" on the welcome page, or change it in Settings.
 
+## What works
+
+| | BlackBerry 10 | Android | Symbian (trial) |
+|---|---|---|---|
+| Private and group chats | Yes | Yes | Yes |
+| Photos, stickers and voice messages | Yes, including sound stickers | Yes, animated stickers show as still images | Yes |
+| Status | Yes | View only | No |
+| Answering group calls | No, notification only | No | No |
+
+## Privacy
+
+WABB connects directly to WhatsApp; there is no WABB server in between, and messages are stored on your phone. On BlackBerry 10 and Symbian, the app also opens the download site to check for a new version. It does not send your messages or account data there.
+
 ## Installing on Android
 
 1. Open Settings, then Security. On Android 2.3: Settings, then Applications.
