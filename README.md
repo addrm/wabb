@@ -14,7 +14,7 @@ An unofficial WhatsApp client for BlackBerry 10, older Android phones and Symbia
 |---|---|---|
 | BlackBerry 10 | `.bar` | OS 10.3.1 or later, rooted |
 | Android | `.apk` | Android 2.3 or later |
-| Symbian Anna and Belle | `.sis` | Hacked phone. Trial version, so far only tried on a Nokia E6 with Anna |
+| Symbian Anna and Belle | `.sis` | Hacked phone. So far only tried on a Nokia E6 with Anna |
 
 If your BlackBerry 10 phone is not rooted, use the Android version (`.apk`) instead.
 
@@ -24,7 +24,7 @@ The Android app is available in Indonesian and English. It starts in Indonesian:
 
 ## What works
 
-| | BlackBerry 10 | Android | Symbian (trial) |
+| | BlackBerry 10 | Android | Symbian |
 |---|---|---|---|
 | Private and group chats | Yes | Yes | Yes |
 | Photos, stickers and voice messages | Yes, including sound stickers | Yes, animated stickers show as still images | Yes |
