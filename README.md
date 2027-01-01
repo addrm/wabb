@@ -27,7 +27,7 @@ The Android app is available in Indonesian and English. It starts in Indonesian:
 | | BlackBerry 10 | Android | Symbian |
 |---|---|---|---|
 | Private and group chats | Yes | Yes | Yes |
-| Photos, stickers and voice messages | Yes, including sound stickers | Yes, animated stickers show as still images | Yes |
+| Photos, stickers and voice messages | Yes, including sound stickers | Yes, including animated and sound stickers | Yes |
 | Status | Yes | View only | No |
 | Answering group calls | No, notification only | No | No |
 
