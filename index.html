@@ -17,9 +17,11 @@ h1,h2,h3,p,ol,ul{margin:0}
 a{color:#0a5394}
 a:focus{outline:3px solid #14233b;outline-offset:2px}
 .isi{max-width:1000px;margin:0 auto;padding:0 20px}
-.draf{background:#14233b;color:#fff;font-size:14px;padding:9px 0}
-.bahasa{float:right;color:#fff;font-weight:bold;padding:9px 0 9px 20px;margin:-9px 0}
-.atas{background:#9ad24c url(gambar/pola.png);text-align:center;padding:34px 0 0}
+.pojok{position:absolute;top:16px;right:20px}
+.pojok a{float:left;width:44px;height:44px;margin-left:10px;border-radius:22px;background:#0a5fa8;color:#fff;font-weight:bold;line-height:44px;text-decoration:none}
+.pojok a:hover{background:#084b86}
+.pojok img{display:block;width:28px;height:24px;margin:9px 0 0 9px;border:0}
+.atas{position:relative;background:#9ad24c url(gambar/pola.png);text-align:center;padding:34px 0 0}
 .merek{margin-bottom:12px}
 .logo{display:inline-block;vertical-align:middle;width:72px;height:72px}
 .tulisan{display:inline-block;vertical-align:middle;margin-left:10px;width:184px;height:52px}
@@ -74,7 +76,8 @@ li{margin-bottom:5px}
 .tanya p{max-width:680px}
 .kaki{background:#14233b;color:#cdd8e6;font-size:14px;padding:24px 0}
 @media (max-width:640px){
-.atas{padding-top:24px}
+.pojok{top:10px;right:12px}
+.atas{padding-top:64px}
 .atas h1{font-size:38px}
 .tulisan{width:153px;height:43px}
 .logo{width:60px;height:60px}
@@ -100,9 +103,8 @@ h2{font-size:26px}
 </style>
 </head>
 <body>
-<div class="draf"><div class="isi lurus"><a class="bahasa" href="en.html">English</a></div></div>
-
 <div class="atas">
+<div class="pojok"><a class="bahasa" href="en.html" title="English">EN</a><a href="#kopi" title="Traktir saya kopi"><img src="gambar/kopi.png" width="28" height="24" alt="Traktir saya kopi"></a></div>
 <div class="isi">
 <div class="merek"><img class="logo" src="gambar/wabb.png" width="72" height="72" alt=""><img class="tulisan" src="gambar/wabb_tulisan.png" width="184" height="52" alt="WABB"></div>
 <h1>WA untuk HP lama</h1>
@@ -275,7 +277,7 @@ h2{font-size:26px}
 <div class="kopi" id="kopi"><div class="isi lurus">
 <img src="gambar/kopi.png" width="190" alt="">
 <h2>Traktir saya kopi</h2>
-<p>WABB gratis. Kalau HP lama Anda jadi terpakai lagi, boleh traktir saya kopi. Tidak wajib, semua unduhan tetap sama.</p>
+<p>WABB adalah proyek hobi dan gratis untuk semua. Kalau HP lama Anda jadi terpakai lagi, secangkir kopi dari Anda akan menemani saya menyiapkan versi berikutnya. Seikhlasnya saja. Terima kasih!</p>
 <a class="tombol" href="https://sociabuzz.com/addrm_wawan/tribe">Traktir kopi</a>
 </div></div>
 
